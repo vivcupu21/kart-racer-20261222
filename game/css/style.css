@@ -1,0 +1,12 @@
+/* Neon Monsoon Kart GP — full-window canvas, sunset page behind it. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: linear-gradient(180deg, #1a0f2e 0%, #4a1d5c 55%, #b84a39 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#game {
+  display: block; width: 100vw; height: 100vh;
+  cursor: pointer; touch-action: none; user-select: none;
+  -webkit-user-select: none;
+}
